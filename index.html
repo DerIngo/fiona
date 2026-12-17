@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9ed">
+  <meta name="description" content="Willkommen in Fionas Welt! Entdecke die Buchstaben ihres Namens und blättere durch ihr kleines Bilderbuch.">
+  <title>Fionas Welt</title>
+  <link rel="icon" href="assets/images/rainbow.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <path id="book-icon" d="M12 6C8.5 3.5 5.5 3.5 2 4.5V19c3.5-1 6.5-1 10 1.5 3.5-2.5 6.5-2.5 10-1.5V4.5C18.5 3.5 15.5 3.5 12 6v14"/>
+      <path id="arrow" d="M3 12h17M13 5l7 7-7 7"/>
+      <path id="cross" d="M6 6l12 12M6 18 18 6"/>
+      <path id="heart" d="M29 52C-25 16 11 -16 29 13C50 -15 84 14 29 52"/>
+      <path id="spark" d="M21 3Q24 -2 27 4C29 20 31 21 43 26Q48 29 42 32C30 35 29 39 26 54Q24 61 20 55C17 39 15 36 3 33Q-3 30 3 26C16 22 17 19 21 3"/>
+      <path id="cloud" d="M29 64C-10 66 -4 30 24 31C24 -7 81 -10 88 23C108 12 123 26 124 37C159 33 162 65 134 64Z"/>
+    </defs>
+  </svg>
+
+  <div class="home" id="start">
+    <header>
+      <a class="brand" href="#start">
+        <img src="assets/images/rainbow.svg" alt="" width="58" height="43">
+        Fionas Welt
+      </a>
+      <nav aria-label="Hauptmenü">
+        <a href="#start" aria-current="page">Start</a>
+        <button data-open="name">Mein Name</button>
+        <button data-open="book">Bilderbuch</button>
+      </nav>
+      <button class="round music" aria-label="Spieluhr" aria-pressed="false" title="Spieluhr starten">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 17V6l11-3v12M9 10l11-3"/>
+          <ellipse cx="6" cy="18" rx="3" ry="2.5"/>
+          <ellipse cx="17" cy="16" rx="3" ry="2.5"/>
+        </svg>
+      </button>
+    </header>
+
+    <main>
+      <div class="intro">
+        <h1>
+          <span class="hello">Hallo, ich bin
+            <svg viewBox="0 0 54 54" aria-hidden="true">
+              <path d="M6 40l16 2M14 16l15 12M39 6l4 15"/>
+            </svg>
+          </span>
+          <span class="letters" aria-label="Fiona"><span>F</span><span>i</span><span>o</span><span>n</span><span>a</span></span>
+        </h1>
+        <p>Ich bin <strong>10 Monate</strong> alt und entdecke die Welt mit großen Augen und kleinen Händen.</p>
+        <button class="primary" data-open="book">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#book-icon"/></svg>
+          Mein Bilderbuch
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg>
+        </button>
+      </div>
+
+      <div class="portrait">
+        <svg class="frame" viewBox="0 0 500 500" role="img" aria-label="Die kleine Fiona lächelt und hält sich an einem grünen Rucksack fest.">
+          <defs>
+            <path id="pebble" d="M245 20C364 11 467 101 479 221S424 456 285 478C147 501 32 429 20 295C9 153 104 31 245 20Z"/>
+            <clipPath id="crop"><use href="#pebble"/></clipPath>
+          </defs>
+          <use href="#pebble" fill="#fff" stroke="#fff" stroke-width="20"/>
+          <image href="assets/images/fiona.webp" width="500" height="667" x="-4" y="16" clip-path="url(#crop)" preserveAspectRatio="xMidYMin slice"/>
+          <use href="#pebble" fill="none" stroke="#e9ac82" stroke-width="2.5" stroke-dasharray="8 9" stroke-linecap="round" transform="translate(-19 -19) scale(1.076)"/>
+        </svg>
+        <svg class="hearts" viewBox="0 0 120 125" aria-hidden="true">
+          <use href="#heart" fill="#ef887c" transform="translate(49 4) rotate(16) scale(1.14)"/>
+          <use href="#heart" fill="#f6b298" transform="translate(77 91) rotate(-13) scale(.59)"/>
+        </svg>
+        <svg class="stars" viewBox="0 0 94 102" aria-hidden="true">
+          <use href="#spark" transform="translate(30 1) rotate(9) scale(1.18)" fill="#f8bc49"/>
+          <use href="#spark" transform="translate(3 63) rotate(-10) scale(.62)" fill="#f9ce70"/>
+        </svg>
+        <img class="bee" src="assets/images/bee.svg" alt="">
+      </div>
+    </main>
+    <svg class="cloud left" viewBox="0 0 158 70" aria-hidden="true"><use href="#cloud"/></svg>
+    <svg class="cloud right" viewBox="0 0 158 70" aria-hidden="true"><use href="#cloud"/></svg>
+    <div class="meadow"></div>
+  </div>
+
+  <dialog id="name" aria-labelledby="name-title">
+    <button class="round close" aria-label="Schließen"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#cross"/></svg></button>
+    <h2 id="name-title">Mein Name</h2>
+    <p>Was steckt in Fiona? Tipp auf einen Buchstaben!</p>
+    <div class="letters" role="group" aria-label="Buchstaben von Fiona">
+      <button aria-pressed="true">F</button>
+      <button aria-pressed="false">i</button>
+      <button aria-pressed="false">o</button>
+      <button aria-pressed="false">n</button>
+      <button aria-pressed="false">a</button>
+    </div>
+    <div class="verse" aria-live="polite">
+      <h3></h3>
+      <p></p>
+    </div>
+  </dialog>
+
+  <dialog id="book" aria-label="Mein Bilderbuch">
+    <button class="round close" aria-label="Schließen"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#cross"/></svg></button>
+    <div aria-live="polite">
+      <section>
+        <img class="page" loading="lazy" src="assets/images/fiona-lernt-stapeln.jpeg" alt="Fiona setzt einen orangefarbenen Becher auf einen Turm. Ihr Teddy schaut zu." width="1536" height="2048">
+        <div>
+          <h2>Fiona lernt Stapeln</h2>
+          <p>Ein Becher, zwei Becher, drei sind es schon. „Schau mal, Teddy, jetzt kommt der vierte!“</p>
+          <p>Fiona streckt die Hand aus. Der Turm wackelt. Teddy hält die Luft an.</p>
+        </div>
+      </section>
+      <section hidden>
+        <img class="page" src="assets/images/fiona.webp" alt="Fiona grinst neben ihrem Rucksack. Hinter ihr winkt ein kleines schwarzes Fusselchen." width="1752" height="2336">
+        <div>
+          <h2>Plumps!</h2>
+          <p>Alle Becher kullern übers Parkett. Einer rollt bis zum Rucksack. Fiona krabbelt hinterher.</p>
+          <p>„Kuckuck! Wer versteckt sich denn da?“ Ein kleiner Fussel winkt ihr zu.</p>
+        </div>
+      </section>
+      <section hidden>
+        <div class="page tower" aria-hidden="true">
+          <span hidden>1</span><span hidden>2</span><span hidden>3</span><span hidden>4</span>
+        </div>
+        <div>
+          <h2>Jetzt bist du dran!</h2>
+          <p id="count"></p>
+          <button class="primary" id="stack">Becher stapeln</button>
+        </div>
+      </section>
+    </div>
+    <div class="controls">
+      <button class="round" id="prev" aria-label="Vorige Seite"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span id="number"></span>
+      <button class="round" id="next" aria-label="Nächste Seite"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

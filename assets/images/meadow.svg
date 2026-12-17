@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 -16 1440 256" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="grass" x2="0" y2="1">
+      <stop stop-color="#b2cf9d"/>
+      <stop offset="1" stop-color="#91bd96"/>
+    </linearGradient>
+    <g id="flower">
+      <path d="M0 7Q-5 41 2 87" stroke="#598f72" stroke-width="4" fill="none"/>
+      <path d="M-1 48Q-30 47 -28 25Q-7 23 -1 48M0 61Q3 32 25 35Q25 54 0 61" fill="#699f79"/>
+      <path d="M-7 -10C-14 -34 13 -33 8 -11C28 -28 35 -1 14 2C38 11 17 31 7 12C13 34 -16 35 -8 12C-22 33 -39 7 -14 2C-37 -2 -23 -27 -7 -10" fill="currentColor"/>
+      <circle r="8" fill="#ffbe47"/>
+    </g>
+    <g id="tulip">
+      <path d="M0 6Q6 40 1 98" fill="none" stroke="#579275" stroke-width="5"/>
+      <path d="M2 80Q-29 71 -28 37Q-4 42 2 80M3 66Q6 32 30 28Q33 49 3 66" fill="#699e75"/>
+      <path d="M0 18Q-25 16 -21 -16Q-20 -24 -8 -12Q-2 -37 8 -13Q23 -29 21 -10Q23 15 0 18" fill="currentColor"/>
+      <path d="M-13 1Q-11 7 -7 8" stroke="#fff4dd" opacity=".58" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <path id="sprig" d="M0 0Q-43 -17 -41 -41Q-23 -47 -8 -19Q-20 -60 -7 -73Q7 -76 3 -23Q14 -57 28 -55Q40 -34 0 0" fill="currentColor"/>
+    <path id="tuft" d="M-9 -6L-5 0M0 -3L1 -10M6 -1L10 -5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+    <g id="field">
+      <use xlink:href="#tuft" x="48" y="13"/>
+      <use xlink:href="#tuft" transform="translate(165 34) scale(.8)"/>
+      <use xlink:href="#tuft" transform="translate(250 9) scale(.55)"/>
+      <use xlink:href="#tuft" x="339" y="40"/>
+      <path d="M91 46l5 -2M121 4l4 2M278 40l6 -3M196 17l3 -2M375 3l3 -1" stroke="#fffbdb" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="bunny" stroke-linecap="round">
+      <path d="M-37 -26C-92 -116 -44 -151 -11 -46L6 -45C15 -145 67 -138 33 -26" fill="#fff5df" stroke="#cda882" stroke-width="2.4"/>
+      <path d="M-33 -42C-66 -104 -43 -124 -21 -47M16 -47C22 -120 54 -127 25 -43" fill="#f3b4a1"/>
+      <path d="M-54 7C-52 -62 44 -70 54 -2C62 51 -58 62 -54 7" fill="#fff5df" stroke="#cda882" stroke-width="2.4"/>
+      <g fill="#593e33">
+        <ellipse cx="-23" cy="-6" rx="4" ry="5.6"/><ellipse cx="22" cy="-6" rx="4" ry="5.6"/>
+        <path d="M-4 -1Q0 -3 4 -1Q0 6 -4 -1"/>
+      </g>
+      <path d="M-7 4Q-4 9 0 3Q4 9 7 4" stroke="#593e33" stroke-width="2" fill="none"/>
+      <g fill="#f7b19c">
+        <ellipse cx="-35" cy="5" rx="9" ry="5.5"/><ellipse cx="34" cy="4" rx="9" ry="5.5"/>
+      </g>
+    </g>
+  </defs>
+
+  <path d="M0 53C211 71 330 228 666 151S1043 168 1440 43V240H0" fill="#e1e9be"/>
+  <path d="M0 110C243 46 505 208 859 161S1194 70 1440 93V240H0" fill="#cbdca9"/>
+  <use xlink:href="#field" transform="translate(150 112) scale(.6)" color="#a6c58e"/>
+  <use xlink:href="#field" transform="translate(1095 105) scale(.7)" color="#a6c58e"/>
+  <path d="M0 83C319 182 527 210 780 191S1265 63 1440 74V240H0" fill="#bed7ac"/>
+  <use xlink:href="#bunny" transform="translate(1234 111) rotate(7)"/>
+  <path d="M0 124Q213 98 434 161C791 264 1147 87 1440 151V240H0" fill="url(#grass)"/>
+  <g fill="#fff5df" stroke="#cda882" stroke-width="2">
+    <ellipse cx="1200" cy="139" rx="14" ry="10"/>
+    <ellipse cx="1261" cy="138" rx="14" ry="10"/>
+  </g>
+  <path d="M0 196Q260 146 553 213T1109 202Q1297 146 1440 158V240H0" fill="#8bbb94"/>
+  <g color="#739f77">
+    <use xlink:href="#field" x="25" y="151"/>
+    <use xlink:href="#field" x="297" y="193"/>
+    <use xlink:href="#field" x="706" y="191"/>
+    <use xlink:href="#field" x="1031" y="157"/>
+    <use xlink:href="#field" x="1136" y="203"/>
+  </g>
+  <g color="#fffced">
+    <use xlink:href="#sprig" transform="translate(30 198) scale(1.7)" color="#72a580"/>
+    <use xlink:href="#tulip" transform="translate(69 98) rotate(-13) scale(1.1)" color="#f09178"/>
+    <use xlink:href="#flower" transform="translate(154 150) rotate(14)"/>
+    <use xlink:href="#tulip" transform="translate(253 178) rotate(21) scale(.67)" color="#fac166"/>
+    <use xlink:href="#sprig" transform="translate(185 247) rotate(-13) scale(.93)" color="#649e79"/>
+    <use xlink:href="#flower" transform="translate(50 208) rotate(-15) scale(1.2)"/>
+    <use xlink:href="#sprig" transform="translate(92 255) rotate(17) scale(1.2)" color="#548f73"/>
+    <use xlink:href="#flower" transform="translate(355 210) rotate(-12) scale(.5)"/>
+    <use xlink:href="#flower" transform="translate(948 217) rotate(16) scale(.5)" color="#ffd780"/>
+    <use xlink:href="#flower" transform="translate(1051 193) rotate(-10) scale(.65)"/>
+    <use xlink:href="#sprig" transform="translate(1135 254) scale(.8)" color="#73a67b"/>
+    <use xlink:href="#sprig" transform="translate(1436 183) scale(1.9)" color="#7caf82"/>
+    <use xlink:href="#flower" transform="translate(1363 107) rotate(12)"/>
+    <use xlink:href="#tulip" transform="translate(1307 167) rotate(-16)" color="#f39286"/>
+    <use xlink:href="#flower" transform="translate(1409 186) rotate(15) scale(.87)" color="#ffdb7c"/>
+    <use xlink:href="#sprig" transform="translate(1359 248) scale(1.3)" color="#548f73"/>
+    <use xlink:href="#flower" transform="translate(1213 225) rotate(-9) scale(.62)"/>
+  </g>
+</svg>
